@@ -11,13 +11,10 @@
 
 ```
 #define _CRT_SECURE_NO_WARNINGS
-#include <stdio.h>
 #include <locale.h>
+#include <stdio.h>
 #include <wchar.h>
 #include <stdbool.h>
-#include <stddef.h>
-#include <stdint.h> 
-#include <windows.h>
 #define PRINT_SIZE(num, name, T)                                   \
     {                                                              \
         T values[2];                                               \
@@ -44,8 +41,6 @@ void dz() {
 }
 int main()
 {
-    SetConsoleOutputCP(65001);
-    SetConsoleCP(65001);
     setlocale(LC_ALL, "ru_RU.UTF-8");
     dz();
     return 0;
